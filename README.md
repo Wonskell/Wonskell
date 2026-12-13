@@ -1,66 +1,35 @@
-# Hi, I'm Maxim 👋
+# Maxim | IT Support Engineer moving into Data Engineering
 
-### Junior Data Engineer | SQL • PostgreSQL • Python • ETL
+**SQL · PostgreSQL · Informatica ETL support · Python**
 
-I have 3+ years of experience in IT systems support and currently focus on Data Engineering.
+I have 3+ years of experience supporting production IT systems. In my current role, I investigate incidents across business services, use SQL and PostgreSQL to diagnose data issues, analyze logs, support Informatica workflows, and verify processing results.
 
-In my current role, I work with SQL and PostgreSQL for data analysis and troubleshooting, support ETL processes built with Informatica, and use Python for data processing and technical diagnostics.
+I am building toward Data Engineering through structured study and hands-on projects. The repositories below are learning projects and are labeled accordingly; they do not represent production Data Engineering experience.
 
-## Tech Stack
+## Selected projects
 
-**Data & Development**
-- SQL
-- PostgreSQL
-- Python
-- ETL
-- Informatica
+### [Gastro Hub — PostgreSQL analytics](https://github.com/Wonskell/de-start-project-gastro-hub)
+**Learning project · PostgreSQL 15**
 
-**Tools & Infrastructure**
-- Git
-- Docker
-- Linux
-- Kubernetes (Lens)
-- Grafana
-- Zabbix
-- Sentry
+Relational schema and SQL analysis for restaurant, menu, manager, and sales data. Demonstrates CTEs, window functions, JSONB queries, materialized views, transactional updates, and a documented migration with locking considerations.
 
-## Projects
+### [SWAPI data extraction](https://github.com/Wonskell/SWAPI-Data-Pipeline)
+**Learning project · Python**
 
-### [SWAPI Data Pipeline](https://github.com/Wonskell/SWAPI-Data-Pipeline)
+Small REST API extraction exercise with pagination, JSON file output, HTTP error handling, and tests using mocked requests. It is a focused learning example, not a production pipeline.
 
-Python data pipeline for extracting data from the Star Wars REST API.
+### [MiniAPI with PostgreSQL](https://github.com/Wonskell/MiniAPI-PostgreSQL)
+**Learning project · ASP.NET Core Minimal API · PostgreSQL**
 
-- REST API data extraction
-- API pagination
-- JSON data processing and export
-- HTTP error handling
-- Automated testing with Pytest
+A small API using handwritten SQL, relational constraints, JSON import/export, and a smoke-test script. Included as additional evidence of SQL and application troubleshooting skills.
 
-### [MiniAPI PostgreSQL](https://github.com/Wonskell/MiniAPI-PostgreSQL)
+## Current focus
 
-Learning project using ASP.NET Core Minimal API and PostgreSQL.
+- Advanced SQL and PostgreSQL
+- Python for data work
+- ETL and data pipeline fundamentals
+- Data Engineering studies at Yandex Practicum
 
-- REST API
-- PostgreSQL
-- ASP.NET Core
-- C#
+## Career focus
 
-## Currently Learning
-
-Currently studying **Data Engineering at Yandex Practicum**.
-
-Current focus:
-- Advanced SQL
-- PostgreSQL
-- Python for Data Engineering
-- Data pipelines
-
-Upcoming topics:
-- Data Warehousing
-- Apache Airflow
-- PySpark
-- Apache Kafka
-
-## Career Focus
-
-Interested in **Data Engineer / Junior Data Engineer / ETL Developer** roles and projects related to data pipelines, ETL processes, SQL and data processing.
+Remote Junior Data Engineer and ETL Developer roles where my production support experience, SQL troubleshooting, and growing data engineering skills are relevant.
